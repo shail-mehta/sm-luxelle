@@ -1,0 +1,175 @@
+{
+  "version": 2,
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Monochrome Access",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "base",
+          "color": "#ffffff",
+          "name": "Base"
+        },
+        {
+          "slug": "contrast",
+          "color": "#000000",
+          "name": "Contrast"
+        },
+        {
+          "slug": "primary",
+          "color": "#e5e5e5",
+          "name": "Primary"
+        },
+        {
+          "slug": "secondary",
+          "color": "#054aa8",
+          "name": "Secondary"
+        },
+        {
+          "slug": "transparent",
+          "color": "transparent",
+          "name": "Transparent"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "primary-white",
+          "gradient": "linear-gradient(#e5e5e5 49.9%,#ffffff 50%)",
+          "name": "Primary color to base"
+        },
+        {
+          "slug": "white-primary",
+          "gradient": "linear-gradient(#ffffff 49.9%,#e5e5e5 50%)",
+          "name": "Horizontal base to Primary color"
+        }
+      ],
+      "duotone": [
+        {
+          "colors": [
+            "#000000",
+            "#054aa8"
+          ],
+          "slug": "secondary-primary",
+          "name": "Secondary and primary"
+        },
+        {
+          "colors": [
+            "#054aa8",
+            "#e5e5e5"
+          ],
+          "slug": "primary-contrast",
+          "name": "Primary and Contrast"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "blocks": {
+      "core/navigation": {
+        "css": "& .wp-block-site-title{ margin:0; font-weight:400;}",
+        "elements": {
+          "link": {
+            "color": {
+              "text": "var(--wp--preset--color--contrast)"
+            },
+            "typography": {
+              "textDecoration": "underline"
+            },
+            ":hover": {
+              "color": {
+                "text": "var(--wp--preset--color--secondary)"
+              },
+              "typography": {
+                "textDecoration": "none"
+              }
+            },
+            ":focus": {
+              "color": {
+                "text": "var(--wp--preset--color--secondary)"
+              }
+            },
+            ":active": {
+              "color": {
+                "text": "var(--wp--preset--color--secondary)"
+              }
+            }
+          }
+        }
+      }
+    },
+    "color": {
+      "background": "var(--wp--preset--color--base)",
+      "text": "var(--wp--preset--color--contrast)"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|atkinson-hyperlegible",
+      "lineHeight": "1.75"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|atkinson-hyperlegible",
+          "fontWeight": "700"
+        }
+      },
+      "button": {
+        "border": {
+          "color": "var(--wp--preset--color--contrast)",
+          "width": "2px",
+          "style": "solid",
+          "radius": "4px"
+        },
+        "color": {
+          "background": "var(--wp--preset--color--primary)",
+          "text": "var(--wp--preset--color--contrast)"
+        },
+        "typography": {
+          "fontFamily": "var:preset|font-family|atkinson-hyperlegible",
+          "fontWeight": "700"
+        },
+        ":hover": {
+          "color": {
+            "background": "var(--wp--preset--color--secondary)",
+            "text": "var(--wp--preset--color--base)"
+          },
+          "border": {
+            "color": "var(--wp--preset--color--secondary)"
+          }
+        }
+      },
+      "caption": {
+        "color": {
+          "text": "var(--wp--preset--color--secondary)"
+        }
+      },
+      "cite": {
+        "color": {
+          "text": "var(--wp--preset--color--secondary)"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--secondary)"
+        },
+        "typography": {
+          "textDecoration": "underline"
+        },
+        ":hover": {
+          "color": {
+            "text": "var(--wp--preset--color--contrast)"
+          }
+        },
+        ":focus": {
+          "color": {
+            "text": "var(--wp--preset--color--contrast)"
+          }
+        },
+        ":active": {
+          "color": {
+            "text": "var(--wp--preset--color--contrast)"
+          }
+        }
+      }
+    }
+  }
+}

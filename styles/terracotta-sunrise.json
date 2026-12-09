@@ -1,0 +1,170 @@
+{
+  "version": 2,
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Terracotta Sunrise",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "base",
+          "color": "#fdf8f2",
+          "name": "Base"
+        },
+        {
+          "slug": "contrast",
+          "color": "#241c18",
+          "name": "Contrast"
+        },
+        {
+          "slug": "primary",
+          "color": "#e8b99a",
+          "name": "Primary"
+        },
+        {
+          "slug": "secondary",
+          "color": "#a63d22",
+          "name": "Secondary"
+        },
+        {
+          "slug": "transparent",
+          "color": "transparent",
+          "name": "Transparent"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "primary-white",
+          "gradient": "linear-gradient(#e8b99a 49.9%,#fdf8f2 50%)",
+          "name": "Primary color to base"
+        },
+        {
+          "slug": "white-primary",
+          "gradient": "linear-gradient(#fdf8f2 49.9%,#e8b99a 50%)",
+          "name": "Horizontal base to Primary color"
+        }
+      ],
+      "duotone": [
+        {
+          "colors": [
+            "#241c18",
+            "#a63d22"
+          ],
+          "slug": "secondary-primary",
+          "name": "Secondary and primary"
+        },
+        {
+          "colors": [
+            "#a63d22",
+            "#e8b99a"
+          ],
+          "slug": "primary-contrast",
+          "name": "Primary and Contrast"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "blocks": {
+      "core/navigation": {
+        "css": "& .wp-block-site-title{ margin:0; font-weight:400;}",
+        "elements": {
+          "link": {
+            "color": {
+              "text": "var(--wp--preset--color--contrast)"
+            },
+            "typography": {
+              "textDecoration": "underline"
+            },
+            ":hover": {
+              "color": {
+                "text": "var(--wp--preset--color--secondary)"
+              },
+              "typography": {
+                "textDecoration": "none"
+              }
+            },
+            ":focus": {
+              "color": {
+                "text": "var(--wp--preset--color--secondary)"
+              }
+            },
+            ":active": {
+              "color": {
+                "text": "var(--wp--preset--color--secondary)"
+              }
+            }
+          }
+        }
+      }
+    },
+    "color": {
+      "background": "var(--wp--preset--color--base)",
+      "text": "var(--wp--preset--color--contrast)"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|inter"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|fraunces",
+          "fontWeight": "600"
+        }
+      },
+      "button": {
+        "border": {
+          "color": "var(--wp--preset--color--transparent)",
+          "width": "4px",
+          "style": "solid",
+          "radius": "4px"
+        },
+        "color": {
+          "background": "var(--wp--preset--color--primary)",
+          "text": "var(--wp--preset--color--contrast)"
+        },
+        "typography": {
+          "fontFamily": "var:preset|font-family|inter",
+          "fontWeight": "600"
+        },
+        ":hover": {
+          "border": {
+            "color": "var(--wp--preset--color--secondary)"
+          }
+        }
+      },
+      "caption": {
+        "color": {
+          "text": "var(--wp--preset--color--secondary)"
+        }
+      },
+      "cite": {
+        "color": {
+          "text": "var(--wp--preset--color--secondary)"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--contrast)"
+        },
+        ":hover": {
+          "color": {
+            "text": "var(--wp--preset--color--secondary)"
+          },
+          "typography": {
+            "textDecoration": "none"
+          }
+        },
+        ":focus": {
+          "color": {
+            "text": "var(--wp--preset--color--secondary)"
+          }
+        },
+        ":active": {
+          "color": {
+            "text": "var(--wp--preset--color--secondary)"
+          }
+        }
+      }
+    }
+  }
+}

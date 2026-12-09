@@ -1,0 +1,824 @@
+# Copyright (C) 2026 shailu25
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SM Luxelle 1.0.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/sm-luxelle\n"
+"POT-Creation-Date: 2026-11-20 04:01+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Generator: Custom Python script\n"
+
+#: patterns/hidden-post-meta.php
+msgid "Categories: "
+msgstr ""
+
+#: patterns/comments.php
+msgid "Comments"
+msgstr ""
+
+#: patterns/hidden-footer.php
+msgid "Copyright"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgid "It looks like nothing was found at this location. Maybe try a search?"
+msgstr ""
+
+#: patterns/query.php
+msgid "No results found."
+msgstr ""
+
+#: patterns/hidden-404.php
+msgid "Page not found"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/hidden-404.php:1
+msgctxt "Pattern title"
+msgid "404"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/404-error-banner.php:1
+msgctxt "Pattern title"
+msgid "404 error banner"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/blog-post-preview.php:1
+msgctxt "Pattern title"
+msgid "Blog post preview"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/charcoal-on-paper-gallery.php:1
+msgctxt "Pattern title"
+msgid "Charcoal on paper gallery"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/columns-with-images.php:1
+msgctxt "Pattern title"
+msgid "Columns with circular images"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/comments.php:1
+msgctxt "Pattern title"
+msgid "Comments"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/company-stats.php:1
+msgctxt "Pattern title"
+msgid "Company stats"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/contact-info.php:1
+msgctxt "Pattern title"
+msgid "Contact info"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/counter-section.php:1
+msgctxt "Pattern title"
+msgid "Counter section"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/feature-highlights.php:1
+msgctxt "Pattern title"
+msgid "Feature highlights"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/hidden-footer.php:1
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/full-width-banner-with-overlap-boxes.php:1
+msgctxt "Pattern title"
+msgid "Full width banner with overlap boxes"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/get-in-touch-cta.php:1
+msgctxt "Pattern title"
+msgid "Get in touch CTA"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/hidden-post-meta.php:1
+msgctxt "Pattern title"
+msgid "Hidden post meta"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/job-openings.php:1
+msgctxt "Pattern title"
+msgid "Job openings"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/monthly-patron-cta.php:1
+msgctxt "Pattern title"
+msgid "Monthly patron CTA"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/newsletter-signup.php:1
+msgctxt "Pattern title"
+msgid "Newsletter signup"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/our-core-values.php:1
+msgctxt "Pattern title"
+msgid "Our core values"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/our-services.php:1
+msgctxt "Pattern title"
+msgid "Our services"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/our-team.php:1
+msgctxt "Pattern title"
+msgid "Our team"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/portfolio-about-section.php:1
+msgctxt "Pattern title"
+msgid "Portfolio about section"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/pricing-table.php:1
+msgctxt "Pattern title"
+msgid "Pricing table"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/query.php:1
+msgctxt "Pattern title"
+msgid "Query"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/smarter-work-cta.php:1
+msgctxt "Pattern title"
+msgid "Smarter work CTA"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/testimonials.php:1
+msgctxt "Pattern title"
+msgid "Testimonials"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/upcoming-features.php:1
+msgctxt "Pattern title"
+msgid "Upcoming features"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/welcome-hero.php:1
+msgctxt "Pattern title"
+msgid "Welcome hero"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/where-we-work.php:1
+msgctxt "Pattern title"
+msgid "Where we work"
+msgstr ""
+
+#. Title of the pattern
+#: patterns/why-choose-us.php:1
+msgctxt "Pattern title"
+msgid "Why choose us"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Search form label"
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Search form submit button text"
+msgid "Search"
+msgstr ""
+
+#: patterns/hidden-footer.php
+msgctxt "copyright date format"
+msgid "Y"
+msgstr ""
+
+#: patterns/blog-post-preview.php
+msgctxt "image alt text"
+msgid "Blog post featured image"
+msgstr ""
+
+#: patterns/our-services.php
+msgctxt "image alt text"
+msgid "Business solution icon"
+msgstr ""
+
+#: patterns/charcoal-on-paper-gallery.php
+msgctxt "image alt text"
+msgid "Charcoal sketch of a building structure"
+msgstr ""
+
+#: patterns/charcoal-on-paper-gallery.php
+msgctxt "image alt text"
+msgid "Charcoal sketch of a seaside scene with a sailboat"
+msgstr ""
+
+#: patterns/charcoal-on-paper-gallery.php
+msgctxt "image alt text"
+msgid "Charcoal sketch of a tower structure"
+msgstr ""
+
+#: patterns/our-services.php
+msgctxt "image alt text"
+msgid "Content strategy icon"
+msgstr ""
+
+#: patterns/feature-highlights.php
+msgctxt "image alt text"
+msgid "Digital marketing icon"
+msgstr ""
+
+#: patterns/our-services.php
+msgctxt "image alt text"
+msgid "Graphic designing icon"
+msgstr ""
+
+#: patterns/our-services.php
+msgctxt "image alt text"
+msgid "Online marketing icon"
+msgstr ""
+
+#: patterns/portfolio-about-section.php
+msgctxt "image alt text"
+msgid "Portrait photo"
+msgstr ""
+
+#: patterns/our-team.php
+msgctxt "image alt text"
+msgid "Team member"
+msgstr ""
+
+#: patterns/feature-highlights.php
+msgctxt "image alt text"
+msgid "UI/UX design icon"
+msgstr ""
+
+#: patterns/feature-highlights.php
+#: patterns/our-services.php
+msgctxt "image alt text"
+msgid "Web development icon"
+msgstr ""
+
+#: patterns/our-services.php
+msgctxt "image alt text"
+msgid "Web technologies icon"
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample button"
+msgid "Apply Now"
+msgstr ""
+
+#: patterns/404-error-banner.php
+msgctxt "sample button"
+msgid "Back to Home"
+msgstr ""
+
+#: patterns/pricing-table.php
+msgctxt "sample button"
+msgid "Buy Now"
+msgstr ""
+
+#: patterns/404-error-banner.php
+msgctxt "sample button"
+msgid "Contact Us"
+msgstr ""
+
+#: patterns/welcome-hero.php
+msgctxt "sample button"
+msgid "Demo"
+msgstr ""
+
+#: patterns/newsletter-signup.php
+msgctxt "sample button"
+msgid "Download Now"
+msgstr ""
+
+#: patterns/newsletter-signup.php
+msgctxt "sample button"
+msgid "Get It Now"
+msgstr ""
+
+#: patterns/smarter-work-cta.php
+msgctxt "sample button"
+msgid "Get Started"
+msgstr ""
+
+#: patterns/monthly-patron-cta.php
+msgctxt "sample button"
+msgid "Join now →"
+msgstr ""
+
+#: patterns/smarter-work-cta.php
+msgctxt "sample button"
+msgid "Learn More"
+msgstr ""
+
+#: patterns/welcome-hero.php
+msgctxt "sample button"
+msgid "Link"
+msgstr ""
+
+#: patterns/portfolio-about-section.php
+msgctxt "sample button"
+msgid "More About Me ➜"
+msgstr ""
+
+#: patterns/blog-post-preview.php
+msgctxt "sample button"
+msgid "Read More"
+msgstr ""
+
+#: patterns/where-we-work.php
+msgctxt "sample button"
+msgid "View Map"
+msgstr ""
+
+#: patterns/full-width-banner-with-overlap-boxes.php
+#: patterns/get-in-touch-cta.php
+msgctxt "sample button"
+msgid "View More"
+msgstr ""
+
+#: patterns/pricing-table.php
+msgctxt "sample content"
+msgid "$10 / Monthly"
+msgstr ""
+
+#: patterns/pricing-table.php
+msgctxt "sample content"
+msgid "$30 / Quarterly"
+msgstr ""
+
+#: patterns/pricing-table.php
+msgctxt "sample content"
+msgid "$80 / Yearly"
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample content"
+msgid "(3+ Year Exp)"
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample content"
+msgid "(4+ Year Exp)"
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample content"
+msgid "(5+ Year Exp)"
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample content"
+msgid "(8+ Year Exp)"
+msgstr ""
+
+#: patterns/charcoal-on-paper-gallery.php
+msgctxt "sample content"
+msgid "18 drawings of structures and seaside scenes."
+msgstr ""
+
+#: patterns/counter-section.php
+msgctxt "sample content"
+msgid "Active Clients"
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample content"
+msgid "Ahmedabad, Gujarat"
+msgstr ""
+
+#: patterns/contact-info.php
+msgctxt "sample content"
+msgid "Ahmedabad, Gujarat 380015"
+msgstr ""
+
+#: patterns/blog-post-preview.php
+msgctxt "sample content"
+msgid "By Admin"
+msgstr ""
+
+#: patterns/company-stats.php
+msgctxt "sample content"
+msgid "Countries"
+msgstr ""
+
+#: patterns/counter-section.php
+msgctxt "sample content"
+msgid "Cups of Coffee"
+msgstr ""
+
+#: patterns/blog-post-preview.php
+msgctxt "sample content"
+msgid "Design"
+msgstr ""
+
+#: patterns/company-stats.php
+msgctxt "sample content"
+msgid "Employees"
+msgstr ""
+
+#: patterns/company-stats.php
+msgctxt "sample content"
+msgid "Experience"
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "sample content"
+msgid "Fusce at est sapien. Aliquam tempus et nulla nisi ut rhoncus, morbi convallis magna. Morbi viverra lobortis ante, volutpat ipsum."
+msgstr ""
+
+#: patterns/counter-section.php
+msgctxt "sample content"
+msgid "Happy Clients"
+msgstr ""
+
+#: patterns/404-error-banner.php
+msgctxt "sample content"
+msgid "Hey captain, looks like you are heading in the wrong direction."
+msgstr ""
+
+#: patterns/our-core-values.php
+msgctxt "sample content"
+msgid "In publishing and graphic design, Lorem ipsum is a placeholder text used to demonstrate the visual form of a document."
+msgstr ""
+
+#: patterns/pricing-table.php
+msgctxt "sample content"
+msgid "Lorem Ipsum"
+msgstr ""
+
+#: patterns/feature-highlights.php
+#: patterns/our-services.php
+#: patterns/upcoming-features.php
+#: patterns/where-we-work.php
+msgctxt "sample content"
+msgid "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+msgstr ""
+
+#: patterns/blog-post-preview.php
+msgctxt "sample content"
+msgid "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the standard dummy text ever since the 1500s."
+msgstr ""
+
+#: patterns/full-width-banner-with-overlap-boxes.php
+msgctxt "sample content"
+msgid "Lorem Ipsum is simply dummy text of the printing."
+msgstr ""
+
+#: patterns/why-choose-us.php
+msgctxt "sample content"
+msgid "Lorem ipsum dolor sit amet, consectetuer adipiscing elit."
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "sample content"
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vitae lorem a neque imperdiet sagittis. Vivamus enim velit."
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample content"
+msgid "Mumbai, Maharashtra"
+msgstr ""
+
+#: patterns/monthly-patron-cta.php
+msgctxt "sample content"
+msgid "Our organization relies on regular donations to continue our support of the artistic community in the form of grants, classes, and special events."
+msgstr ""
+
+#: patterns/company-stats.php
+msgctxt "sample content"
+msgid "Projects"
+msgstr ""
+
+#: patterns/counter-section.php
+msgctxt "sample content"
+msgid "Projects Completed"
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample content"
+msgid "Pune, Maharashtra"
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "sample content"
+msgid "Quisque ullamcorper nulla eu elementum consectetur ex iaculis quis. Vestibulum et faucibus. Quisque vitae mi pellentesque."
+msgstr ""
+
+#: patterns/columns-with-images.php
+msgctxt "sample content"
+msgid "Sample content. Replace the text with your own content."
+msgstr ""
+
+#: patterns/welcome-hero.php
+msgctxt "sample content"
+msgid "Thank you for visiting our demo template! This is a default project that provides you with a variety of customizable options. Feel free to explore and make changes as needed."
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample content"
+msgid "Wanting to become a vital part of an ever-challenging work environment?"
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "sample content"
+msgid "—Allison Taylor, Designer"
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "sample content"
+msgid "—Anthony Breck, Developer"
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "sample content"
+msgid "—Rebecca Jones, Coach"
+msgstr ""
+
+#: patterns/404-error-banner.php
+msgctxt "sample heading"
+msgid "404 - Page Not Found"
+msgstr ""
+
+#: patterns/newsletter-signup.php
+msgctxt "sample heading"
+msgid "A Simple Newsletter"
+msgstr ""
+
+#: patterns/contact-info.php
+msgctxt "sample heading"
+msgid "Address"
+msgstr ""
+
+#: patterns/pricing-table.php
+msgctxt "sample heading"
+msgid "Advanced"
+msgstr ""
+
+#: patterns/where-we-work.php
+msgctxt "sample heading"
+msgid "Ahmedabad"
+msgstr ""
+
+#: patterns/where-we-work.php
+msgctxt "sample heading"
+msgid "Australia"
+msgstr ""
+
+#: patterns/monthly-patron-cta.php
+msgctxt "sample heading"
+msgid "Become A Monthly Patron"
+msgstr ""
+
+#: patterns/where-we-work.php
+msgctxt "sample heading"
+msgid "Boston"
+msgstr ""
+
+#: patterns/our-services.php
+msgctxt "sample heading"
+msgid "Business Solution"
+msgstr ""
+
+#: patterns/upcoming-features.php
+msgctxt "sample heading"
+msgid "Campus"
+msgstr ""
+
+#: patterns/upcoming-features.php
+msgctxt "sample heading"
+msgid "Certification"
+msgstr ""
+
+#: patterns/charcoal-on-paper-gallery.php
+msgctxt "sample heading"
+msgid "Charcoal on paper"
+msgstr ""
+
+#: patterns/our-services.php
+msgctxt "sample heading"
+msgid "Content strategy"
+msgstr ""
+
+#: patterns/our-team.php
+msgctxt "sample heading"
+msgid "Creative Team"
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample heading"
+msgid "Current Job Openings"
+msgstr ""
+
+#: patterns/feature-highlights.php
+#: patterns/full-width-banner-with-overlap-boxes.php
+msgctxt "sample heading"
+msgid "Digital Marketing"
+msgstr ""
+
+#: patterns/contact-info.php
+msgctxt "sample heading"
+msgid "Email"
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample heading"
+msgid "Full Stack Developer"
+msgstr ""
+
+#: patterns/get-in-touch-cta.php
+msgctxt "sample heading"
+msgid "Get In Touch"
+msgstr ""
+
+#: patterns/our-services.php
+msgctxt "sample heading"
+msgid "Graphic Designing"
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample heading"
+msgid "HTML Developer"
+msgstr ""
+
+#: patterns/blog-post-preview.php
+msgctxt "sample heading"
+msgid "How to design a website that people actually love to use"
+msgstr ""
+
+#: patterns/our-core-values.php
+msgctxt "sample heading"
+msgid "Mission"
+msgstr ""
+
+#: patterns/full-width-banner-with-overlap-boxes.php
+msgctxt "sample heading"
+msgid "Mobile Development"
+msgstr ""
+
+#: patterns/where-we-work.php
+msgctxt "sample heading"
+msgid "Mumbai"
+msgstr ""
+
+#: patterns/where-we-work.php
+msgctxt "sample heading"
+msgid "New York"
+msgstr ""
+
+#: patterns/upcoming-features.php
+msgctxt "sample heading"
+msgid "Notification"
+msgstr ""
+
+#: patterns/our-services.php
+msgctxt "sample heading"
+msgid "Online Marketing"
+msgstr ""
+
+#: patterns/where-we-work.php
+msgctxt "sample heading"
+msgid "Our World Wide Offices"
+msgstr ""
+
+#: patterns/contact-info.php
+msgctxt "sample heading"
+msgid "Phone"
+msgstr ""
+
+#: patterns/pricing-table.php
+msgctxt "sample heading"
+msgid "Premium"
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample heading"
+msgid "Project Manager"
+msgstr ""
+
+#: patterns/our-services.php
+msgctxt "sample heading"
+msgid "Services we can help you with"
+msgstr ""
+
+#: patterns/feature-highlights.php
+msgctxt "sample heading"
+msgid "Special Features"
+msgstr ""
+
+#: patterns/pricing-table.php
+msgctxt "sample heading"
+msgid "Starter"
+msgstr ""
+
+#: patterns/feature-highlights.php
+msgctxt "sample heading"
+msgid "UI/UX Design"
+msgstr ""
+
+#: patterns/upcoming-features.php
+msgctxt "sample heading"
+msgid "Upcoming Features"
+msgstr ""
+
+#: patterns/our-core-values.php
+msgctxt "sample heading"
+msgid "Values"
+msgstr ""
+
+#: patterns/our-core-values.php
+msgctxt "sample heading"
+msgid "Vision"
+msgstr ""
+
+#: patterns/where-we-work.php
+msgctxt "sample heading"
+msgid "Washington"
+msgstr ""
+
+#: patterns/our-team.php
+msgctxt "sample heading"
+msgid "We are a Professional Creative Team"
+msgstr ""
+
+#: patterns/portfolio-about-section.php
+msgctxt "sample heading"
+msgid "Web Designer &amp; Front-End Developer"
+msgstr ""
+
+#: patterns/feature-highlights.php
+#: patterns/full-width-banner-with-overlap-boxes.php
+msgctxt "sample heading"
+msgid "Web Development"
+msgstr ""
+
+#: patterns/our-services.php
+msgctxt "sample heading"
+msgid "Web Technologies"
+msgstr ""
+
+#: patterns/our-services.php
+msgctxt "sample heading"
+msgid "Web development"
+msgstr ""
+
+#: patterns/welcome-hero.php
+msgctxt "sample heading"
+msgid "Welcome to our Demo Template"
+msgstr ""
+
+#: patterns/our-services.php
+msgctxt "sample heading"
+msgid "What We Can Do For You"
+msgstr ""
+
+#: patterns/why-choose-us.php
+msgctxt "sample heading"
+msgid "Why choose us?"
+msgstr ""
+
+#: patterns/job-openings.php
+msgctxt "sample heading"
+msgid "WordPress Developer"
+msgstr ""
+
+#: patterns/smarter-work-cta.php
+msgctxt "sample heading"
+msgid "Your hard work is now made smarter"
+msgstr ""

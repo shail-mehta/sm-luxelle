@@ -1,0 +1,259 @@
+/*
+Theme Name: SM Luxelle
+Author: shailu25
+Author URI: https://profiles.wordpress.org/shailu25/
+Theme URI: 
+Tags: blog, portfolio, full-site-editing, block-patterns, block-styles, wide-blocks, editor-style, custom-colors, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+Text Domain: sm-luxelle
+Requires at least: 6.4
+Requires PHP: 7.4
+Tested up to: 7.1
+Version: 1.0.4
+Description: A flexible full-site-editing block theme for blogs, portfolios, and small business sites. Includes a wide library of ready-to-use block patterns and style variations, so you can reshape colors, typography, and layout without touching code. All fonts are bundled locally for fast, privacy-friendly performance.
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+SM Luxelle WordPress Theme, Copyright 2026 shailu25
+SM Luxelle is distributed under the terms of the GNU GPL.
+*/
+
+/* Styles intended only for the front.*/
+html {
+	scroll-behavior: smooth;
+}
+
+@media screen and (prefers-reduced-motion: reduce) {
+
+	html {
+		scroll-behavior: auto;
+	}
+}
+
+body {
+	-moz-osx-font-smoothing: grayscale;
+	-webkit-font-smoothing: antialiased;
+}
+
+/* Full width banner with overlap boxes pattern */
+.sm-luxelle-overlap-columns {
+	position: relative;
+	z-index: 2;
+	margin-top: -64px !important;
+}
+
+.sm-luxelle-overlap-card {
+	border-radius: 10px;
+	box-shadow: 0 14px 34px rgba(0, 0, 0, 0.14);
+}
+
+/* Our services pattern */
+.sm-luxelle-service-card {
+	border-radius: 10px;
+}
+
+.sm-luxelle-service-icon {
+	margin-bottom: 0.5em;
+}
+
+.sm-luxelle-service-icon img {
+	display: block;
+	width: 64px;
+	height: 64px;
+}
+
+/* Where we work pattern */
+.sm-luxelle-office-card {
+	border-radius: 10px;
+	border-width: 1px;
+	border-style: solid;
+	border-color: currentColor;
+	opacity: 0.96;
+}
+
+/* Job openings pattern */
+.sm-luxelle-job-card {
+	border-width: 2px;
+	border-style: solid;
+	border-color: currentColor;
+	opacity: 0.96;
+}
+
+/* Portfolio about pattern */
+.sm-luxelle-portfolio-photo {
+	overflow: hidden;
+	border-radius: 10px;
+}
+
+.sm-luxelle-portfolio-photo img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+/* Why choose us pattern */
+.sm-luxelle-reason-number {
+	font-size: 64px;
+	line-height: 1;
+	font-weight: 700;
+}
+
+/* Our core values pattern */
+.sm-luxelle-value-card {
+	border-radius: 15px 0 15px 0;
+	border-width: 1px;
+	border-style: solid;
+	border-color: var(--wp--preset--color--secondary);
+}
+
+.sm-luxelle-value-card img {
+	display: block;
+	width: 48px;
+	height: 48px;
+}
+
+/* Smarter CTA pattern */
+.sm-luxelle-smarter-cta img {
+	display: block;
+}
+
+/* Counter section pattern */
+.sm-luxelle-counter-number {
+	font-size: 56px;
+	line-height: 1;
+	font-weight: 700;
+}
+
+/* Newsletter pattern */
+.sm-luxelle-newsletter-btn-accent .wp-block-button__link {
+	border: 1px solid var(--wp--preset--color--secondary);
+	color: var(--wp--preset--color--secondary);
+}
+
+/* Feature highlights pattern */
+.sm-luxelle-feature-icon img {
+	display: block;
+	width: 56px;
+	height: 56px;
+}
+
+.sm-luxelle-feature-illustration img {
+	display: block;
+	width: 100%;
+	height: auto;
+	max-width: 360px;
+	margin: 0 auto;
+}
+
+/* Company stats pattern */
+.sm-luxelle-stat-card {
+	border-radius: 10px;
+	border-width: 1px;
+	border-style: solid;
+	border-color: currentColor;
+	opacity: 0.96;
+	text-align: center;
+}
+
+/* 404 error banner pattern */
+.sm-luxelle-404-cover {
+	min-height: 420px;
+}
+
+.sm-luxelle-404-cover .wp-block-cover__inner-container > * {
+	color: #ffffff;
+}
+
+.sm-luxelle-404-outline-btn .wp-block-button__link {
+	border: 2px solid #ffffff;
+	color: #ffffff;
+}
+
+/* Upcoming features pattern */
+.sm-luxelle-arch-card {
+	border: 3px solid currentColor;
+	border-radius: 150px 150px 30px 30px;
+	text-align: center;
+}
+
+.sm-luxelle-arch-card img {
+	display: block;
+	width: 56px;
+	height: 56px;
+	margin: 0 auto;
+}
+
+/* Contact info pattern */
+.sm-luxelle-contact-card {
+	border-radius: 10px;
+	border-width: 1px;
+	border-style: solid;
+	border-color: currentColor;
+	opacity: 0.96;
+	text-align: center;
+}
+
+.sm-luxelle-contact-card img {
+	display: block;
+	width: 40px;
+	height: 40px;
+	margin: 0 auto;
+}
+
+/* Pricing table pattern */
+.sm-luxelle-pricing-card {
+	border-radius: 10px;
+	text-align: center;
+}
+
+.sm-luxelle-pricing-card ul {
+	list-style: none;
+	padding: 0;
+	margin: 0 0 var(--wp--preset--spacing--30, 1.5rem) 0;
+	text-align: left;
+}
+
+.sm-luxelle-pricing-card ul li {
+	padding: 6px 0;
+	border-bottom: 1px solid currentColor;
+	border-bottom-color: color-mix(in srgb, currentColor 15%, transparent);
+}
+
+.sm-luxelle-pricing-highlight {
+	border: 2px solid var(--wp--preset--color--secondary);
+}
+
+/* Our team pattern */
+.sm-luxelle-team-star img {
+	display: block;
+	width: 36px;
+	height: 36px;
+}
+
+.sm-luxelle-team-photo img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 10px;
+}
+
+/* Blog section pattern */
+.sm-luxelle-blog-card {
+	border-radius: 10px;
+	border-width: 1px;
+	border-style: solid;
+	border-color: currentColor;
+	opacity: 0.96;
+}
+
+.sm-luxelle-blog-thumbnail img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 10px 10px 0 0;
+}
+
+.sm-luxelle-blog-meta {
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	opacity: 0.8;
+}
